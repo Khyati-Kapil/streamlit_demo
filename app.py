@@ -1,10 +1,8 @@
 import streamlit as st
 import numpy as np
 import matplotlib.pyplot as plt
-from sklearn.datasets import make_classification, make_moons, make_circles
-from sklearn.tree import DecisionTreeClassifier, plot_tree
-from sklearn.model_selection import train_test_split
-from matplotlib.colors import ListedColormap
+import plotly.express as px
+import plotly.graph_objects as go
 
 st.set_page_config(layout="wide")
 st.title("🌳 Decision Tree Visualizer")
